@@ -1,0 +1,44 @@
+[
+  {
+    "report_id": "JR-1",
+    "tender_id": "PWD-2025-0842",
+    "text": "Road resurfacing quality is poor at independent site segment 1.",
+    "issue_tag": "quality",
+    "language": "en",
+    "location": "road segment 1",
+    "reporter_hash": "demo-citizen-1",
+    "source_ref": {
+      "file": "citizen_reports.json",
+      "location": "item 1",
+      "kind": "ground"
+    }
+  },
+  {
+    "report_id": "JR-2",
+    "tender_id": "PWD-2025-0842",
+    "text": "Road resurfacing quality is poor at independent site segment 2.",
+    "issue_tag": "quality",
+    "language": "en",
+    "location": "road segment 2",
+    "reporter_hash": "demo-citizen-2",
+    "source_ref": {
+      "file": "citizen_reports.json",
+      "location": "item 2",
+      "kind": "ground"
+    }
+  },
+  {
+    "report_id": "JR-3",
+    "tender_id": "PWD-2025-0842",
+    "text": "Road resurfacing quality is poor at independent site segment 3.",
+    "issue_tag": "quality",
+    "language": "en",
+    "location": "road segment 3",
+    "reporter_hash": "demo-citizen-3",
+    "source_ref": {
+      "file": "citizen_reports.json",
+      "location": "item 3",
+      "kind": "ground"
+    }
+  }
+]

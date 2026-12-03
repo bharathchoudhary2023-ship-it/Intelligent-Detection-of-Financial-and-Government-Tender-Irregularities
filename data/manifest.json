@@ -1,0 +1,23 @@
+[
+  {
+    "dataset_version": "satarka-demo-3",
+    "tender_count": 500,
+    "bid_count": 1500,
+    "company_count": 19,
+    "amendment_count": 19,
+    "payment_count": 500,
+    "citizen_report_count": 3,
+    "departments": [
+      "Education",
+      "Health",
+      "Public Works"
+    ],
+    "financial_years": [
+      "2023-24",
+      "2024-25",
+      "2025-26"
+    ],
+    "injected_case": "PWD-2025-0842",
+    "benign_specialty_case": "PWD-2025-0911"
+  }
+]

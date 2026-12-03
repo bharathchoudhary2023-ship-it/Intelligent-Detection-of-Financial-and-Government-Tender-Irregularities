@@ -1,0 +1,306 @@
+[
+  {
+    "name": "Apex Infra Pvt Ltd",
+    "directors": [
+      "DIN-094812"
+    ],
+    "addresses": [
+      "#44 Main Road"
+    ],
+    "phones": [
+      "9000019157"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 2"
+    }
+  },
+  {
+    "name": "Zenith Roadworks",
+    "directors": [
+      "DIN-094812"
+    ],
+    "addresses": [
+      "#44 Main Road"
+    ],
+    "phones": [
+      "9000082592"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 3"
+    }
+  },
+  {
+    "name": "River Roadworks Ltd",
+    "directors": [
+      "DIN-706580"
+    ],
+    "addresses": [
+      "21 Industrial Road"
+    ],
+    "phones": [
+      "9000006580"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 4"
+    }
+  },
+  {
+    "name": "Civic Roads LLP",
+    "directors": [
+      "DIN-477301"
+    ],
+    "addresses": [
+      "22 Industrial Road"
+    ],
+    "phones": [
+      "9000077301"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 5"
+    }
+  },
+  {
+    "name": "Highland Engineering",
+    "directors": [
+      "DIN-763643"
+    ],
+    "addresses": [
+      "44 Industrial Road"
+    ],
+    "phones": [
+      "9000063643"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 6"
+    }
+  },
+  {
+    "name": "Apex Infrastructure",
+    "directors": [
+      "DIN-094812"
+    ],
+    "addresses": [
+      "#44 Main Road"
+    ],
+    "phones": [
+      "9000000101"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 21"
+    }
+  },
+  {
+    "name": "Civic Structures Ltd",
+    "directors": [
+      "DIN-727376"
+    ],
+    "addresses": [
+      "17 Industrial Road"
+    ],
+    "phones": [
+      "9000027376"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 8"
+    }
+  },
+  {
+    "name": "Northspan Projects",
+    "directors": [
+      "DIN-952131"
+    ],
+    "addresses": [
+      "52 Industrial Road"
+    ],
+    "phones": [
+      "9000052131"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 9"
+    }
+  },
+  {
+    "name": "MedAxis Healthcare",
+    "directors": [
+      "DIN-549376"
+    ],
+    "addresses": [
+      "17 Industrial Road"
+    ],
+    "phones": [
+      "9000049376"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 10"
+    }
+  },
+  {
+    "name": "Swasthya Medicals Pvt Ltd",
+    "directors": [
+      "DIN-925157"
+    ],
+    "addresses": [
+      "38 Industrial Road"
+    ],
+    "phones": [
+      "9000025157"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 11"
+    }
+  },
+  {
+    "name": "Careline Devices Ltd",
+    "directors": [
+      "DIN-335398"
+    ],
+    "addresses": [
+      "39 Industrial Road"
+    ],
+    "phones": [
+      "9000035398"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 12"
+    }
+  },
+  {
+    "name": "Aarogya Systems",
+    "directors": [
+      "DIN-659997"
+    ],
+    "addresses": [
+      "78 Industrial Road"
+    ],
+    "phones": [
+      "9000059997"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 13"
+    }
+  },
+  {
+    "name": "Buildwell Projects",
+    "directors": [
+      "DIN-276379"
+    ],
+    "addresses": [
+      "60 Industrial Road"
+    ],
+    "phones": [
+      "9000076379"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 14"
+    }
+  },
+  {
+    "name": "Metro Works LLP",
+    "directors": [
+      "DIN-559834"
+    ],
+    "addresses": [
+      "75 Industrial Road"
+    ],
+    "phones": [
+      "9000059834"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 15"
+    }
+  },
+  {
+    "name": "EduConstruct Pvt Ltd",
+    "directors": [
+      "DIN-642169"
+    ],
+    "addresses": [
+      "10 Industrial Road"
+    ],
+    "phones": [
+      "9000042169"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 16"
+    }
+  },
+  {
+    "name": "Saras Infrastructure",
+    "directors": [
+      "DIN-123272"
+    ],
+    "addresses": [
+      "73 Industrial Road"
+    ],
+    "phones": [
+      "9000023272"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 17"
+    }
+  },
+  {
+    "name": "Digital Systems India",
+    "directors": [
+      "DIN-934336"
+    ],
+    "addresses": [
+      "17 Industrial Road"
+    ],
+    "phones": [
+      "9000034336"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 18"
+    }
+  },
+  {
+    "name": "Techline Supplies",
+    "directors": [
+      "DIN-180395"
+    ],
+    "addresses": [
+      "76 Industrial Road"
+    ],
+    "phones": [
+      "9000080395"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 19"
+    }
+  },
+  {
+    "name": "Vertex IT Pvt Ltd",
+    "directors": [
+      "DIN-919724"
+    ],
+    "addresses": [
+      "45 Industrial Road"
+    ],
+    "phones": [
+      "9000019724"
+    ],
+    "source_ref": {
+      "file": "company_registry.csv",
+      "location": "row 20"
+    }
+  }
+]

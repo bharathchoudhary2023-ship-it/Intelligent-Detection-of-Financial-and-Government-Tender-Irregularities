@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/satarka.sqlite3
+data/citizen_uploads/
+data/vendor_graph.html
+data/*voice_response.mp3
